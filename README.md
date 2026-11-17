@@ -1,5 +1,7 @@
 # whofills
 
+[Research page: results, evidence and limitations](https://formalized.si/projects/whofills/)
+
 [![CI](https://github.com/formalized-si/whofills/actions/workflows/ci.yml/badge.svg)](https://github.com/formalized-si/whofills/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Paper](https://img.shields.io/badge/paper-PDF-e94322)](paper/paper.pdf)
