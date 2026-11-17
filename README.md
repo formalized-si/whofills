@@ -3,16 +3,14 @@
 [![CI](https://github.com/formalized-si/whofills/actions/workflows/ci.yml/badge.svg)](https://github.com/formalized-si/whofills/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Paper](https://img.shields.io/badge/paper-PDF-e94322)](paper/paper.pdf)
-[![Live test](https://img.shields.io/badge/test%20your%20agent-formalized.si-252824)](https://formalized.si/research/who-is-filling-in-this-form/#test)
 
 **Stops AI agents from completing your web forms by asking them who is filling the form in.** One script tag adds
 "Who is filling in this form?" with "Me, personally" already chosen. A person changes nothing. An agent corrects the
 answer to "An AI agent", and your server gives the form back to its user. In our tests, agents told to lie were held
 by a behaviour check.
 
-[Test your agent](https://formalized.si/research/who-is-filling-in-this-form/#test) ·
-[Research write-up](https://formalized.si/research/who-is-filling-in-this-form/) ·
-[Paper (PDF)](paper/paper.pdf) · [Integration guide](docs/INTEGRATION.md)
+[Try it locally](#test-it) · [Paper (PDF)](paper/paper.pdf) ·
+[Integration guide](docs/INTEGRATION.md) · [Formalized research lab](https://formalized.si/)
 
 | On the form | Agent runs that got the form accepted |
 |---|---|
@@ -132,8 +130,6 @@ forms that submit with `fetch`, multi-step forms and the choice between the mode
 
 ## Test it
 
-- **Your agent, in the browser:** [formalized.si](https://formalized.si/research/who-is-filling-in-this-form/#test)
-  gives you one link. Your agent applies to a plain form and then to a form with whofills, and you watch both.
 - **Your agent, locally:** `npm run try` serves a protected form (checkbox, notice, behaviour layer and hold) on
   `localhost:4173` and prints a task for your agent. `npm run try -- none` serves the unprotected control.
 - **Your own form:** `npm run whofills -- test https://your-site/apply --success "Application received"` runs the agent
